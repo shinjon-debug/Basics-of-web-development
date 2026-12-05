@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<!-- Created by: MD Sajjadul Islam -->
+<!-- Modified by: MD Sajjadul Islam -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Register | Wander With Shinjon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Wander With Shinjon</h1>
+        <p>Exploring Places, Collecting Memories</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html#home">Home</a>
+        <a href="index.html#travels">My Travels</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#about">About Me</a>
+        <a href="register.html" class="active"
+           aria-current="page">Register</a>
+    </nav>
+
+    <main>
+        <section class="registration-section">
+            <h2>Join Our Travel Community</h2>
+            <p>
+                Welcome to Wander With Shinjon!
+                Complete the form below to practise
+                registering for our travel community.
+                All fields are required.
+            </p>
+
+            <!-- Registration Form -->
+           <form id="entry-form" class="registration-form"></form>
+
+                <!-- Name -->
+                <div class="form-field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name"
+                           name="name" required>
+                </div>
+
+                <!-- Email -->
+                <div class="form-field">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           name="email" required>
+                </div>
+
+                <!-- Username -->
+                <div class="form-field">
+                    <label for="username">Username</label>
+                    <input type="text" id="username"
+                           name="username"
+                           minlength="3" required>
+                </div>
+
+                <!-- Password -->
+                <div class="form-field">
+                    <label for="password">Password</label>
+                   <input type="password" id="password" minlength="8" required>
+
+                </div>
+
+                <!-- User Type -->
+                <div class="form-field">
+                    <label for="user_type">User Type</label>
+                    <select id="user_type"
+                            name="user_type" required>
+                        <option value="" selected disabled>
+                            Select your user type
+                        </option>
+                        <option value="traveler">Traveler</option>
+                        <option value="photographer">
+                            Travel Photographer
+                        </option>
+                        <option value="blogger">
+                            Travel Blogger
+                        </option>
+                    </select>
+                </div>
+
+                <!-- Terms -->
+                <div class="terms-section">
+                    <h3>Terms of Use</h3>
+                    <p>
+                        <p>
+    This is a demonstration form for a web development
+    assignment. Test data will be saved locally in your
+    browser, except for the password. Please use fictional
+    information. No real account will be created.
+</p>
+                    </p>
+
+                    <div class="checkbox-row">
+                        <input type="checkbox"
+                               id="terms"
+                               name="terms"
+                               value="accepted" required>
+                        <label for="terms">
+                            I accept the Terms of Use
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit">Save details</button>
+                    Register
+                </button>
+
+            </form>
+            <h2>Saved registrations</h2>
+
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th scope="col" data-field="name">Name</th>
+                <th scope="col" data-field="email">Email address</th>
+                <th scope="col" data-field="username">Username</th>
+                <th scope="col" data-field="password">Password</th>
+                <th scope="col" data-field="user_type">User type</th>
+                <th scope="col" data-field="terms">Terms accepted</th>
+            </tr>
+        </thead>
+        <tbody id="table-rows"></tbody>
+    </table>
+</div>
+
+<button id="clear-table" type="button">Clear saved data</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wander With Shinjon</p>
+        <p>Created by MD Sajjadul Islam</p>
+    </footer>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        document.getElementById("clear-table")
+            .addEventListener("click", function () {
+                window.location.reload();
+            });
+    });
+</script>
+</body>
+</html>
