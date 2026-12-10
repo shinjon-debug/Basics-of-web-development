@@ -1,16 +1,19 @@
 
 <!DOCTYPE html>
-<!-- Created by: MD Sajjadul Islam -->
-<!-- Modified by: MD Sajjadul Islam -->
 <html lang="en">
 <head>
+    <!-- Created by: MD Sajjadul Islam -->
+    <!-- Modified by: MD Sajjadul Islam -->
+
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Register | Wander With Shinjon</title>
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
     <!-- Header -->
@@ -21,7 +24,7 @@
 
     <!-- Navigation -->
     <nav>
-        <a href="index.html#home">Home</a>
+        <a href="index.html">Home</a>
         <a href="index.html#travels">My Travels</a>
         <a href="gallery.html">Gallery</a>
         <a href="index.html#about">About Me</a>
@@ -31,7 +34,9 @@
 
     <main>
         <section class="registration-section">
+
             <h2>Join Our Travel Community</h2>
+
             <p>
                 Welcome to Wander With Shinjon!
                 Complete the form below to practise
@@ -40,7 +45,7 @@
             </p>
 
             <!-- Registration Form -->
-           <form id="entry-form" class="registration-form"></form>
+            <form id="entry-form" class="registration-form">
 
                 <!-- Name -->
                 <div class="form-field">
@@ -67,8 +72,8 @@
                 <!-- Password -->
                 <div class="form-field">
                     <label for="password">Password</label>
-                   <input type="password" id="password" minlength="8" required>
-
+                    <input type="password" id="password"
+                           minlength="8" required>
                 </div>
 
                 <!-- User Type -->
@@ -92,13 +97,13 @@
                 <!-- Terms -->
                 <div class="terms-section">
                     <h3>Terms of Use</h3>
+
                     <p>
-                        <p>
-    This is a demonstration form for a web development
-    assignment. Test data will be saved locally in your
-    browser, except for the password. Please use fictional
-    information. No real account will be created.
-</p>
+                        This is a demonstration form for a web
+                        development assignment. Test data will
+                        be saved locally in your browser, except
+                        for the password. Please use fictional
+                        information. No real account will be created.
                     </p>
 
                     <div class="checkbox-row">
@@ -106,6 +111,7 @@
                                id="terms"
                                name="terms"
                                value="accepted" required>
+
                         <label for="terms">
                             I accept the Terms of Use
                         </label>
@@ -114,43 +120,51 @@
 
                 <!-- Submit -->
                 <button type="submit">Save details</button>
-                    Register
-                </button>
 
             </form>
+
+            <!-- Saved Registrations Table -->
             <h2>Saved registrations</h2>
 
-<div class="table-container">
-    <table>
-        <thead>
-            <tr>
-                <th scope="col" data-field="name">Name</th>
-                <th scope="col" data-field="email">Email address</th>
-                <th scope="col" data-field="username">Username</th>
-                <th scope="col" data-field="password">Password</th>
-                <th scope="col" data-field="user_type">User type</th>
-                <th scope="col" data-field="terms">Terms accepted</th>
-            </tr>
-        </thead>
-        <tbody id="table-rows"></tbody>
-    </table>
-</div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-field="name">Name</th>
+                            <th scope="col" data-field="email">Email address</th>
+                            <th scope="col" data-field="username">Username</th>
+                            <th scope="col" data-field="password">Password</th>
+                            <th scope="col" data-field="user_type">User type</th>
+                            <th scope="col" data-field="terms">Terms accepted</th>
+                        </tr>
+                    </thead>
 
-<button id="clear-table" type="button">Clear saved data</button>
+                    <tbody id="table-rows"></tbody>
+                </table>
+            </div>
+
+            <button id="clear-table" type="button">
+                Clear saved data
+            </button>
+
         </section>
     </main>
 
+    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Wander With Shinjon</p>
         <p>Created by MD Sajjadul Islam</p>
     </footer>
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-        document.getElementById("clear-table")
-            .addEventListener("click", function () {
-                window.location.reload();
-            });
-    });
-</script>
+
+    <!-- Reload page after clearing saved data -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("clear-table")
+                .addEventListener("click", function () {
+                    window.location.reload();
+                });
+        });
+    </script>
+
 </body>
 </html>
